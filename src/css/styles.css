@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 5rem 0;
+  padding: 0;
+  background: white;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  min-height: 100vh;
+  color: white;
+  font-family: "TASA Orbiter";
+  font-size: 1.2rem;
+}
+
+header {
+  margin: 5rem 2rem;
+}
+
+h1 {
+  font-size: 4rem;
+  margin: 0;
+  color: white;
+  text-align: center;
+  font-family: "Archivo Black";
+  font-weight: 900;
+  text-shadow: -1px 1px 1px rgba(20, 35, 50, 0.8);
+}
+
+img {
+  width: 80%;
+  max-width: 400px;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+  border-radius: 10px;
+}
+
+a {
+  width: 200px;
+  margin: 20px auto;
+  padding: 1.25rem 2rem;
+  background-color: rgba(20, 35, 50, 0.8);
+  border-radius: 999rem;
+  border-color: white;
+  border-width: 4px;
+  border-style: dashed;
+  font-family: "Archivo Black";
+  color: white;
+  display: block;
+  text-decoration: none;
+
+  &:hover {
+    background-color: rgba(0, 128, 255, 0.8);
+  }
+}
+
+.text {
+  text-align: justify;
+  width: 80%;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 1rem 2rem;
+  background-color: rgba(20, 35, 50, 0.8);
+  border-radius: 10px;
+}
+
+.audio {
+  text-align: center;
+}
+
+.airport {
+  background-image: url(../../assets/img/aeroport.jpg);
+}
+
+.sky {
+  background-image: url(../../assets/img/ciel.jpg);
+}
